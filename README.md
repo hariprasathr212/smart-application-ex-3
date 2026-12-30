@@ -1,5 +1,5 @@
 # smart-application-ex-3
-# Experiment 12 – MQTT Broker Configuration and ESP32 Publish/Subscribe
+#  MQTT Broker Configuration and ESP32 Publish/Subscribe
 
 ## Aim
 To configure an MQTT broker and establish communication between an ESP32 and Node-RED using the MQTT publish/subscribe protocol.
